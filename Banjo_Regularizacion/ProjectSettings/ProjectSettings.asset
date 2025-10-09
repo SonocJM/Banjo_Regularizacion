@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 28
-  productGUID: 9753f5fa537c8f344aac0e58513a908e
+  productGUID: 7a5d8fec3116de44ba79577b372b1a04
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: Regularizacion
+  productName: Banjo_Regularizacion
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -636,14 +636,14 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: Regularizacion
+  metroPackageName: Banjo_Regularizacion
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: Regularizacion
+  metroApplicationDescription: Banjo_Regularizacion
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -714,10 +714,10 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: 4d63fcf2-da7e-41d9-99f4-f44d85d91202
+  cloudProjectId: 18fea2ed-8da6-4422-8fe7-4bcc22518da1
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: Regularizacion
+  projectName: Banjo_Regularizacion
   organizationId: sonx_jm
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
